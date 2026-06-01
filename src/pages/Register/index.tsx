@@ -40,32 +40,21 @@ export default function Register() {
                             "endereco.referencia",
                         ) as string,
                     },
+                    descricao_curta: "",
+                    descricao: "",
+                    horario_funcionamento: {
+                        segunda: [
+                            { inicio: "08:00", fim: "12:00" },
+                            { inicio: "14:00", fim: "18:00" },
+                        ],
+                        terca: [{ inicio: "09:00", fim: "17:00" }],
+                    },
+                    aberto_manual: false,
+                    ativo: false,
+                    verificado: false,
+                    destaque: false,
                 },
                 imagemFile,
-            );
-            console.log(
-                {
-                    nome: formData.get("nome") as string,
-                    categoria: formData.get("categoria") as string,
-                    subcategoria: formData.get("subcategoria") as string,
-                    avaliacao: 5.0,
-                    qtdAvaliacao: 15,
-                    contato: {
-                        telefone: formData.get("contato.telefone") as string,
-                        email: formData.get("contato.email") as string,
-                        website: formData.get("contato.website") as string,
-                        instagram: formData.get("contato.instagram") as string,
-                    },
-                    endereco: {
-                        rua: formData.get("endereco.rua") as string,
-                        bairro: formData.get("endereco.bairro") as string,
-                        referencia: formData.get(
-                            "endereco.referencia",
-                        ) as string,
-                    },
-                },
-                imagemFile,
-                "tudo",
             );
         } catch (error) {
             alert("Erro ao cadastrar");

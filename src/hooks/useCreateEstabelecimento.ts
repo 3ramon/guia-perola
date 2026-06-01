@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { createEstabelecimento } from "../services/estabelecimentoService";
+import { createEstabelecimento } from "../services/adminEstabelecimentoService";
 import { Estabelecimento } from "../types";
 import { uploadImagem } from "../services";
 
